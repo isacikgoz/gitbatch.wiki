@@ -1,0 +1,17 @@
+- **tab**: Switch mode
+- **↑** or **k**: Up
+- **↓** or **j**: Down
+- **b**: Iterate over branches
+- **r**: Iterate over remotes
+- **e**: Iterate over remote branches
+- **s**: Iterate over commits
+- **d**: Show commit diff
+- **c**: Controls or close windows if a pop-up window opened
+- **enter**: Start queue
+- **space**: Add to queue
+- **ctrl + c**: Force application to quit        
+- **backspace**: Remove all from queue         
+- **n**: Sort repositories by Name             
+- **m**: Sort repositories by Modification date
+- **q**: Quit
+- **ctrl + space**: Add all to queue   
