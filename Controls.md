@@ -9,9 +9,9 @@
 - **c**: Controls or close windows if a pop-up window opened
 - **enter**: Start queue
 - **space**: Add to queue
-- **ctrl + c**: Force application to quit        
+- **ctrl + space**: Add all to queue   
 - **backspace**: Remove all from queue         
 - **n**: Sort repositories by Name             
 - **m**: Sort repositories by Modification date
 - **q**: Quit
-- **ctrl + space**: Add all to queue   
+- **ctrl + c**: Force application to quit  
