@@ -1,11 +1,12 @@
+### Common Key Bindings
+- **q**: Quit
 - **tab**: Switch mode
 - **↑** or **k**: Up
 - **↓** or **j**: Down
-- **b**: Iterate over branches
-- **r**: Iterate over remotes
-- **e**: Iterate over remote branches
-- **s**: Iterate over commits
-- **d**: Show commit diff
+- **←** or **h**: Previous Panel
+- **→** or **l**: Next Panel
+- **ctrl + c**: Force application to quit 
+### Repository Section KeyBindings
 - **c**: Controls or close windows if a pop-up window opened
 - **enter**: Start queue
 - **space**: Add to queue
@@ -13,5 +14,5 @@
 - **backspace**: Remove all from queue         
 - **n**: Sort repositories by Name             
 - **m**: Sort repositories by Modification date
-- **q**: Quit
-- **ctrl + c**: Force application to quit  
+### Commits Section KeyBindings
+- **d**: Show commit diff 
