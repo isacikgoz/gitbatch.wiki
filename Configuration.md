@@ -11,5 +11,5 @@ paths: # give absolute path(s) as below and avoid using '~' or environment varia
 - </path/to/your/directory1>
 - </path/to/your/directory2>
 ...
-
+```
 p.s. if you want to ignore config, start `gitbatch` with `-i` flag
