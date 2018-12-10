@@ -6,8 +6,9 @@
 - **←** or **h**: Previous Panel
 - **→** or **l**: Next Panel
 - **ctrl + c**: Force application to quit 
-### Repository Section KeyBindings
 - **c**: Controls or close windows if a pop-up window opened
+### Repository Section KeyBindings
+- **s**: Show repository status
 - **enter**: Start queue
 - **space**: Add to queue
 - **ctrl + space**: Add all to queue   
@@ -16,3 +17,10 @@
 - **m**: Sort repositories by Modification date
 ### Commits Section KeyBindings
 - **d**: Show commit diff 
+### Remote Branches KeyBindings
+- **s**: Synchronize remote branches with remote
+### Status Section KeyBindings
+- **t**: Stash changes
+- **p**: Pop changes
+- **a**: Add files to index
+- **r**: Reset item
