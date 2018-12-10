@@ -12,4 +12,6 @@ paths: # give absolute path(s) as below and avoid using '~' or environment varia
 - </path/to/your/directory2>
 ...
 ```
+Here is the screencast of config
+[![asciicast](https://asciinema.org/a/Ln0SHtkOPgxJAoqCn6ADG0U2W.svg)](https://asciinema.org/a/Ln0SHtkOPgxJAoqCn6ADG0U2W)
 p.s. if you want to ignore config, start `gitbatch` with `-i` flag
