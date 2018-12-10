@@ -1,3 +1,6 @@
+You can press **c** key on main window to see keybindigs
+[![asciicast](https://asciinema.org/a/VzMIhAKh9lHfk4oMKuoAQEtrv.svg)](https://asciinema.org/a/VzMIhAKh9lHfk4oMKuoAQEtrv)
+
 ### Common Key Bindings
 - **q**: Quit
 - **tab**: Switch mode
