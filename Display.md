@@ -11,5 +11,5 @@
 - the queued indicator color represents the operation same as mode color
 
 #### Commit Screen
-- if hash color is cyan it means that commit is a local commit, if yellow it means it is a commit that will merge in to your active branch if you pull or merge
+- if hash color is cyan it means that commit is a local commit, if yellow it means it is a commit that will merge in to your active branch if you pull or merge and if blue it means the commit is not pushed to remote repository
 - you can see the diff by simply pressing **d** on the selected commit
