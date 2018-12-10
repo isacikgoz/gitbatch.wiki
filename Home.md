@@ -1,6 +1,6 @@
 Welcome to the gitbatch wiki!
 
-gitbatch scans its working directory by default to customize run gitbatch with this command line arguments if needed:
+`gitbatch` scans its working directory by default. To customize; run `gitbatch` with this command line arguments if needed:
 
 ```bash
   -d, --directory=/home/isacikgoz ...  
