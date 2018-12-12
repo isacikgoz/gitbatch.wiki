@@ -1,4 +1,5 @@
-Welcome to the gitbatch wiki!
+To have better git experience in any platform or app, I recommend to use ssh authentication if the remote server supports it.
+ Welcome to the gitbatch wiki!
 
 - To see keybindings refer to [Controls page](https://github.com/isacikgoz/gitbatch/wiki/Controls)
 - Learn how to config app at [Configuration page](https://github.com/isacikgoz/gitbatch/wiki/Configuration)
