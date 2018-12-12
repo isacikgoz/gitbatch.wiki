@@ -1,0 +1,3 @@
+- Feedbacks are welcome. For now, known issues are:
+  - At very low probability app fails to load repositories, try again it will load next time (multithreading problem).
+  - Colors vary to your terminal theme colors, so if the contrast is not enough on some color decisions; discussions are welcome.
