@@ -3,21 +3,23 @@ You can press **c** key on main window to see keybindigs
 
 ### Common Key Bindings
 - **q**: Quit
-- **tab**: Switch mode
+- **f**: Fetch mode
+- **p**: Pull mode
+- **m**: Merge mode
+- **tab**: Next Panel
 - **↑** or **k**: Up
 - **↓** or **j**: Down
-- **←** or **h**: Previous Panel
-- **→** or **l**: Next Panel
 - **ctrl + c**: Force application to quit 
-- **c**: Controls or close windows if a pop-up window opened
+- **esc**: Close windows if a pop-up window opened
 ### Repository Section KeyBindings
+- **c**: Controls
 - **s**: Show repository status
 - **enter**: Start queue
 - **space**: Add to queue
 - **ctrl + space**: Add all to queue   
 - **backspace**: Remove all from queue         
 - **n**: Sort repositories by Name             
-- **m**: Sort repositories by Modification date
+- **r**: Sort repositories by Modification date
 ### Commits Section KeyBindings
 - **d**: Show commit diff 
 ### Remote Branches KeyBindings
@@ -27,3 +29,6 @@ You can press **c** key on main window to see keybindigs
 - **p**: Pop changes
 - **a**: Add files to index
 - **r**: Reset item
+- **ctrl +a**: Add all files to index
+- **ctrl r**: Reset all items
+- **m**: Commit changes
