@@ -4,14 +4,14 @@
 - ~/Library/Application Support/gitbatch   #for darwin(macos)
 - %APPDATA\gitbatch   # for windows
 
-`config.yml` is the name of the config file and it is in YAML format. The file *currently* can hold two types of configuration argument. These are
+`config.yml` is the name of the config file and it is in YAML format. The file *currently* can hold five types of configuration argument. These are
 ```
 mode: <mode> # can be fetch, pull, merge
 paths: # give absolute path(s) as below and avoid using '~' or environment variables
 - </path/to/your/directory1>
 - </path/to/your/directory2>
 ...
+loglevel: <level> # since stdout is occupied by gui, it is sesible to run at least error level
+quick: <bool> # if true, runs without gui and fetchs/pulls all repositories in the given directory(s)
+recursion: <number> # number of recursions to search git repositories for a given directory(s)
 ```
-Here is the screencast of config
-[![asciicast](https://asciinema.org/a/Ln0SHtkOPgxJAoqCn6ADG0U2W.svg)](https://asciinema.org/a/Ln0SHtkOPgxJAoqCn6ADG0U2W)
-p.s. if you want to ignore config, start `gitbatch` with `-i` flag
