@@ -1,5 +1,5 @@
 You can press **c** key on main window to see keybindigs
-[![asciicast](https://asciinema.org/a/VzMIhAKh9lHfk4oMKuoAQEtrv.svg)](https://asciinema.org/a/VzMIhAKh9lHfk4oMKuoAQEtrv)
+[![asciicast](https://asciinema.org/a/miVImUCbLCTCna50LWQ9ghQeN.svg)](https://asciinema.org/a/miVImUCbLCTCna50LWQ9ghQeN)
 
 ### Common Key Bindings
 - **q**: Quit
