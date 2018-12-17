@@ -5,6 +5,8 @@ To have better git experience in any platform or app, I recommend to use ssh aut
   - [BitBucket Set up an SSH key](https://confluence.atlassian.com/bitbucket/set-up-ssh-for-git-728138079.html)
 
 ### Pages
+- Want to use gitbatch? [Installation page](https://github.com/isacikgoz/gitbatch/wiki/Installation)
+- Override default configs? [Application arguments page](https://github.com/isacikgoz/gitbatch/wiki/Application-arguments)
 - To see keybindings refer to [Controls page](https://github.com/isacikgoz/gitbatch/wiki/Controls)
 - Learn how to config app at [Configuration page](https://github.com/isacikgoz/gitbatch/wiki/Configuration)
 - Wonder what mode does what? see [Modes page](https://github.com/isacikgoz/gitbatch/wiki/Modes)
