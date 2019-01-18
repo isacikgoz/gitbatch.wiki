@@ -5,14 +5,14 @@ Download the latest binary from [Release Page](https://github.com/isacikgoz/gitb
 
 ### macOS (darwin)
 ```bash
-curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.2.1/gitbatch_0.2.1_darwin_amd64.tar.gz  
-tar -xzf gitbatch_0.2.1_darwin_amd64.tar.gz  
+curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.4.1/gitbatch_0.4.1_darwin_amd64.tar.gz  
+tar -xzf gitbatch_0.4.1_darwin_amd64.tar.gz  
 ```
 
 ### Linux
 ```bash
-curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.2.1/gitbatch_0.2.1_linux_amd64.tar.gz
-tar xzf gitbatch_0.2.1_linux_amd64.tar.gz
+curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.4.1/gitbatch_0.4.1_linux_amd64.tar.gz
+tar xzf gitbatch_0.4.1_linux_amd64.tar.gz
 ```
 
 ### After that please put executable to your `PATH` like:
