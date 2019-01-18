@@ -1,17 +1,14 @@
-You can press **c** key on main window to see keybindigs
-[![asciicast](https://asciinema.org/a/miVImUCbLCTCna50LWQ9ghQeN.svg)](https://asciinema.org/a/miVImUCbLCTCna50LWQ9ghQeN)
 
-### Common Key Bindings
+### Repositories Panel Bindings
 - **q**: Quit
 - **f**: Fetch mode
 - **p**: Pull mode
 - **m**: Merge mode
-- **tab**: Next Panel
+- **tab**: Focus to repository
 - **↑** or **k**: Up
 - **↓** or **j**: Down
 - **ctrl + c**: Force application to quit 
-- **esc**: Close windows if a pop-up window opened
-### Repository Section KeyBindings
+- **esc/q**: Close windows if a pop-up window opened
 - **c**: Controls
 - **s**: Show repository status
 - **enter**: Start queue
@@ -20,15 +17,21 @@ You can press **c** key on main window to see keybindigs
 - **backspace**: Remove all from queue         
 - **n**: Sort repositories by Name             
 - **r**: Sort repositories by Modification date
-### Commits Section KeyBindings
+### Commits Panel KeyBindings
+- **↑** or **k**: Up
+- **↓** or **j**: Down
 - **d**: Show commit diff 
-### Remote Branches KeyBindings
-- **s**: Synchronize remote branches with remote
-### Status Section KeyBindings
+- **s** Show commit short stat 
+### Remotes/branches/stashes Panel KeyBindings
+- **↑** or **k**: Up
+- **↓** or **j**: Down
+- **space**: select
+### Status Panel KeyBindings
+- **d**: Show file diff 
+- **s** Show overall stat 
 - **t**: Stash changes
 - **p**: Pop changes
-- **a**: Add files to index
-- **r**: Reset item
+- **space**: Add/reset files to index
 - **ctrl +a**: Add all files to index
 - **ctrl r**: Reset all items
-- **m**: Commit changes
+- **c**: Commit changes
