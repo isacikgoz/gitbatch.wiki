@@ -4,16 +4,18 @@
 - **f**: Fetch mode
 - **p**: Pull mode
 - **m**: Merge mode
+- **c**: Checkout mode
 - **tab**: Focus to repository
 - **↑** or **k**: Up
 - **↓** or **j**: Down
 - **ctrl + c**: Force application to quit 
 - **esc/q**: Close windows if a pop-up window opened
-- **c**: Controls
+- **h**: Help/Controls
 - **s**: Show repository status
 - **enter**: Start queue
 - **space**: Add to queue
 - **ctrl + space**: Add all to queue   
+- **ctrl + b**: Batch checkout target branch selection 
 - **backspace**: Remove all from queue         
 - **n**: Sort repositories by Name             
 - **r**: Sort repositories by Modification date
