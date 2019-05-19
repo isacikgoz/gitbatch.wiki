@@ -5,14 +5,14 @@ Download the latest binary from [Release Page](https://github.com/isacikgoz/gitb
 
 ### macOS (darwin)
 ```bash
-curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.4.1/gitbatch_0.4.1_darwin_amd64.tar.gz  
-tar -xzf gitbatch_0.4.1_darwin_amd64.tar.gz  
+curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.5.0/gitbatch_0.5.0_darwin_amd64.tar.gz  
+tar -xzf gitbatch_0.5.0_darwin_amd64.tar.gz  
 ```
 
 ### Linux
 ```bash
-curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.4.1/gitbatch_0.4.1_linux_amd64.tar.gz
-tar xzf gitbatch_0.4.1_linux_amd64.tar.gz
+curl -OL https://github.com/isacikgoz/gitbatch/releases/download/v0.5.0/gitbatch_0.5.0_linux_amd64.tar.gz
+tar xzf gitbatch_0.5.0_linux_amd64.tar.gz
 ```
 
 ### After that please put executable to your `PATH` like:
@@ -21,7 +21,7 @@ sudo mv gitbatch /usr/local/bin
 ```
 
 ## Source Build
-Source build requires golang compiler and minimum golang 1.10 is recommended.
+Source build requires golang compiler and minimum golang 1.12 is recommended.
 - If you don't have golang installed refer to [golang.org](https://golang.org/dl/).
 - You should have $GOPATH env variable set and your $PATH should include $GOPATH/bin to run app from anywhere.
 
